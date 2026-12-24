@@ -15,9 +15,9 @@ I'm excited about using automation and cloud technology to build scalable, relia
 - OS & Terminal: macOS Sequoia 15.1 + Git Bash 
 
 ## My Real App Idea (Draft)
-- **Problem:** What small everyday problem does it solve?
-- **User:** Who will use it?
-- **First Feature:** One working endpoint or screen to ship first. 
+- **Problem:** Learners often struggle to track their study hours, completed labs, and learning progress consistently.
+- **User:** Students and tutors.
+- **First Feature:** Build a REST API endpoint that allows users to log their weekly study hours and track completed labs.
 
 ## Learning Log
 | Week | Topic | Proof / Link | 
