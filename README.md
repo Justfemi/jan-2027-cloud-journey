@@ -1,1 +1,1 @@
-# -jan-2027-cloud-journey
+# jan-2027-cloud-journey
